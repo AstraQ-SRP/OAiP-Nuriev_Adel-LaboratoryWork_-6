@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="AgeVerification.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ArithmeticProgressionWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="CalculatingExpression.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="MatrixAddition.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="MatrixByColumns.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ReversedUnidimensionalArray.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

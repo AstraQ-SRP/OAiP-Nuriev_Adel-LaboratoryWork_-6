@@ -1,0 +1,141 @@
+﻿<Window x:Class="NurievAdel_Lab6.MatrixAddition"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NurievAdel_Lab6"
+        mc:Ignorable="d"
+        Title="Сложение двех неквадратных матриц" Height="450" Width="800" Background="Black">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+              Padding="10">
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" BorderBrush="White" BorderThickness="2">
+                <TextBlock Text=" Задание 4.3.11: Написать программу, выполняющую расчет суммы двух
+неквадратных матриц. Матрицы должны храниться в памяти в виде
+двумерного динамического массива, размерности матриц вводятся
+пользователем с клавиатуры. Предусмотреть генерацию значений
+матриц как случайных вещественных чисел в диапазоне от -2.5 до
+2.5"
+                           TextWrapping="Wrap"
+                           MaxWidth="750"
+                           TextAlignment="Center"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           FontSize="12"
+                           Foreground="White"/>
+            </Border>
+            <StackPanel Grid.Row="1" Margin="0, 0, 0, 10">
+                <TextBlock Text="Введите размеры матрицы:"
+                           FontSize="16" 
+                           FontWeight="Bold"
+                           HorizontalAlignment="Left"
+                           VerticalAlignment="Center"
+                           Foreground="White"/>
+                <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                    <TextBlock Text="Строк:"
+                               VerticalAlignment="Center"
+                               Margin="0,0,5,0"
+                               Foreground="White"/>
+                    <TextBox x:Name="RowsBox"
+                             Text="3"
+                             Width="50"
+                             Margin="0,0,20,0"
+                             TextAlignment="Center"
+                             VerticalAlignment="Center"
+                             HorizontalAlignment="Center"/>
+                    <TextBlock Text="Столбцов:"
+                               VerticalAlignment="Center"
+                               Margin="0,0,5,0"
+                               Foreground="White"/>
+                    <TextBox x:Name="ColsBox"
+                             Text="4"
+                             Width="50"
+                             Margin="0,0,20,0"
+                             TextAlignment="Center"
+                             VerticalAlignment="Center"
+                             HorizontalAlignment="Center"/>
+                    <Button x:Name="CreateButton"
+                            Content="Создать матрицу"
+                            Padding="10,5"
+                            BorderBrush="Black"
+                            BorderThickness="0.5"
+                            Foreground="White"
+                            Background="Brown"
+                            Margin="0, 0, 20, 0"
+                            Click="CreateButton_Click"/>
+                    <Button x:Name="RandomButton"
+                            Content="Сгенерировать случайные числа в матрицах"
+                            Padding="10,5"
+                            BorderBrush="Black"
+                            BorderThickness="0.5"
+                            Foreground="White"
+                            Background="Brown"
+                            Click="RandomButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+            <TextBlock Grid.Row="2"
+                       Text="Введите элементы матрицы:"
+                       FontSize="16"
+                       FontWeight="Bold"
+                       VerticalAlignment="Center"
+                       Foreground="White"
+                       Margin="0, 0, 0, 5"/>
+            <Grid Grid.Row="3">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Margin="0,0,5,0" Padding="5">
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" MaxHeight="500">
+                        <StackPanel x:Name="FirstMatrix"/>
+                    </ScrollViewer>
+                </Border>
+
+                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Margin="5,0,0,0" Padding="5">
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" MaxHeight="500">
+                        <StackPanel x:Name="SecondMatrix"/>
+                    </ScrollViewer>
+                </Border>
+            </Grid>
+            <StackPanel Grid.Row="4" VerticalAlignment="Center">
+                <Button x:Name="SumButton" 
+                        Content="Сложение матриц"
+                        Padding="15,8" 
+                        FontSize="14" 
+                        HorizontalAlignment="Center"
+                        Foreground="White"
+                        Background="Brown"
+                        Click="SumButton_Click"/>
+                <TextBlock x:Name="ResultText" 
+                           Text="" 
+                           Margin="0,20,0,0" 
+                           TextWrapping="Wrap" 
+                           HorizontalAlignment="Center"
+                           Foreground="White"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="5" Margin="0,10,0,0">
+                <TextBlock Text="Результат сложения матриц:" 
+                           FontSize="16" 
+                           FontWeight="Bold"
+                           Foreground="White"/>
+                <Border BorderBrush="Green" BorderThickness="1" Margin="0,5,0,0" Padding="10">
+                    <TextBlock x:Name="ArrayText" 
+                               Text="" 
+                               TextWrapping="Wrap" 
+                               FontSize="14"
+                               Foreground="White"/>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>

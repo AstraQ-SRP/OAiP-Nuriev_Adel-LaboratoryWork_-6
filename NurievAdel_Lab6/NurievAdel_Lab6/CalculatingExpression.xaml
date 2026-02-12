@@ -1,0 +1,56 @@
+﻿<Window x:Class="NurievAdel_Lab6.CalculatingExpression"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NurievAdel_Lab6"
+        mc:Ignorable="d"
+        Title="Вычисление выражения" Height="450" Width="800">
+    <Viewbox>
+        <Grid Margin="25">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="Задача - вычислить данное выражение:"
+                   Grid.Row="0"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   TextAlignment="Center"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   Margin="10, 10, 10, 15"/>
+            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="∑(i=1..50) ∑(j=1..100) (j - i + 1)/(i + j)"
+                       TextAlignment="Center"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       FontSize="15"
+                       Margin="10"/>
+                <Button x:Name="CalculateButton"
+                    Content="ВЫЧИСЛИТЬ"
+                    FontSize="15"
+                    FontWeight="DemiBold"
+                    BorderBrush="Black"
+                    BorderThickness="1"
+                    Background="Brown"
+                    Click="ResultCalculateButton"
+                    Margin="15, 0, 0, 0"/>
+            </StackPanel>
+            <ProgressBar x:Name="ProgressBar"
+                     Grid.Row="2"
+                     Height="20"
+                     Margin="0, 20, 0, 10"/>
+            <TextBlock x:Name="ResultNumber"
+                   Grid.Row="3"
+                   Text="Результат будет отображен здесь..."
+                   Margin="0, 15, 0, 0"
+                   FontSize="15"
+                   TextAlignment="Center"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"/>
+        </Grid>
+    </Viewbox>
+</Window>
